@@ -1,0 +1,73 @@
+{
+  "name": "Amazon-Computers",
+  "loader": "Amazon",
+  "root": "data/Amazon",
+  "status": "ok",
+  "error": null,
+  "torch_version": "2.12.0+cpu",
+  "root_exists": true,
+  "root_size_bytes": 125882158,
+  "root_size_human": "120.05 MB",
+  "root_file_count": 8,
+  "raw_exists": false,
+  "processed_exists": false,
+  "dataset_repr": "AmazonComputers()",
+  "dataset_len": 1,
+  "data": {
+    "x": {
+      "shape": [
+        13752,
+        767
+      ],
+      "dtype": "torch.float32",
+      "numel": 10547784,
+      "element_size": 4,
+      "memory_bytes": 42191136,
+      "memory_human": "40.24 MB",
+      "min": 0.0,
+      "max": 1.0
+    },
+    "edge_index": {
+      "shape": [
+        2,
+        491722
+      ],
+      "dtype": "torch.int64",
+      "numel": 983444,
+      "element_size": 8,
+      "memory_bytes": 7867552,
+      "memory_human": "7.50 MB",
+      "min": 0.0,
+      "max": 13751.0
+    },
+    "edge_attr": null,
+    "y": {
+      "shape": [
+        13752
+      ],
+      "dtype": "torch.int64",
+      "numel": 13752,
+      "element_size": 8,
+      "memory_bytes": 110016,
+      "memory_human": "107.44 KB",
+      "min": 0.0,
+      "max": 9.0
+    },
+    "pos": null,
+    "num_nodes": 13752,
+    "num_edges": 491722,
+    "num_node_features": 767,
+    "is_undirected": true,
+    "has_isolated_nodes": true,
+    "has_self_loops": false,
+    "masks": {},
+    "num_labels_total": 13752,
+    "num_classes_approx": 10,
+    "unique_labels_count": 10,
+    "keys": [
+      "edge_index",
+      "x",
+      "y"
+    ]
+  }
+}

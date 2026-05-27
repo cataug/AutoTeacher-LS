@@ -1,0 +1,821 @@
+[
+  {
+    "name": "Cora",
+    "loader": "Planetoid",
+    "root": "data/Planetoid",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 116599019,
+    "root_size_human": "111.20 MB",
+    "root_file_count": 33,
+    "raw_exists": false,
+    "processed_exists": false,
+    "dataset_repr": "Cora()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          2708,
+          1433
+        ],
+        "dtype": "torch.float32",
+        "numel": 3880564,
+        "element_size": 4,
+        "memory_bytes": 15522256,
+        "memory_human": "14.80 MB",
+        "min": 0.0,
+        "max": 1.0
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          10556
+        ],
+        "dtype": "torch.int64",
+        "numel": 21112,
+        "element_size": 8,
+        "memory_bytes": 168896,
+        "memory_human": "164.94 KB",
+        "min": 0.0,
+        "max": 2707.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          2708
+        ],
+        "dtype": "torch.int64",
+        "numel": 2708,
+        "element_size": 8,
+        "memory_bytes": 21664,
+        "memory_human": "21.16 KB",
+        "min": 0.0,
+        "max": 6.0
+      },
+      "pos": null,
+      "num_nodes": 2708,
+      "num_edges": 10556,
+      "num_node_features": 1433,
+      "is_undirected": true,
+      "has_isolated_nodes": false,
+      "has_self_loops": false,
+      "masks": {
+        "train_mask": {
+          "shape": [
+            2708
+          ],
+          "dtype": "torch.bool",
+          "numel": 2708,
+          "element_size": 1,
+          "memory_bytes": 2708,
+          "memory_human": "2.64 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 140
+        },
+        "val_mask": {
+          "shape": [
+            2708
+          ],
+          "dtype": "torch.bool",
+          "numel": 2708,
+          "element_size": 1,
+          "memory_bytes": 2708,
+          "memory_human": "2.64 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 500
+        },
+        "test_mask": {
+          "shape": [
+            2708
+          ],
+          "dtype": "torch.bool",
+          "numel": 2708,
+          "element_size": 1,
+          "memory_bytes": 2708,
+          "memory_human": "2.64 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 1000
+        }
+      },
+      "num_labels_total": 2708,
+      "num_classes_approx": 7,
+      "unique_labels_count": 7,
+      "keys": [
+        "y",
+        "x",
+        "edge_index",
+        "test_mask",
+        "val_mask",
+        "train_mask"
+      ]
+    }
+  },
+  {
+    "name": "CiteSeer",
+    "loader": "Planetoid",
+    "root": "data/Planetoid",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 116599019,
+    "root_size_human": "111.20 MB",
+    "root_file_count": 33,
+    "raw_exists": false,
+    "processed_exists": false,
+    "dataset_repr": "CiteSeer()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          3327,
+          3703
+        ],
+        "dtype": "torch.float32",
+        "numel": 12319881,
+        "element_size": 4,
+        "memory_bytes": 49279524,
+        "memory_human": "47.00 MB",
+        "min": 0.0,
+        "max": 1.0
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          9104
+        ],
+        "dtype": "torch.int64",
+        "numel": 18208,
+        "element_size": 8,
+        "memory_bytes": 145664,
+        "memory_human": "142.25 KB",
+        "min": 0.0,
+        "max": 3326.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          3327
+        ],
+        "dtype": "torch.int64",
+        "numel": 3327,
+        "element_size": 8,
+        "memory_bytes": 26616,
+        "memory_human": "25.99 KB",
+        "min": 0.0,
+        "max": 5.0
+      },
+      "pos": null,
+      "num_nodes": 3327,
+      "num_edges": 9104,
+      "num_node_features": 3703,
+      "is_undirected": true,
+      "has_isolated_nodes": true,
+      "has_self_loops": false,
+      "masks": {
+        "train_mask": {
+          "shape": [
+            3327
+          ],
+          "dtype": "torch.bool",
+          "numel": 3327,
+          "element_size": 1,
+          "memory_bytes": 3327,
+          "memory_human": "3.25 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 120
+        },
+        "val_mask": {
+          "shape": [
+            3327
+          ],
+          "dtype": "torch.bool",
+          "numel": 3327,
+          "element_size": 1,
+          "memory_bytes": 3327,
+          "memory_human": "3.25 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 500
+        },
+        "test_mask": {
+          "shape": [
+            3327
+          ],
+          "dtype": "torch.bool",
+          "numel": 3327,
+          "element_size": 1,
+          "memory_bytes": 3327,
+          "memory_human": "3.25 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 1000
+        }
+      },
+      "num_labels_total": 3327,
+      "num_classes_approx": 6,
+      "unique_labels_count": 6,
+      "keys": [
+        "test_mask",
+        "val_mask",
+        "edge_index",
+        "train_mask",
+        "x",
+        "y"
+      ]
+    }
+  },
+  {
+    "name": "PubMed",
+    "loader": "Planetoid",
+    "root": "data/Planetoid",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 116599019,
+    "root_size_human": "111.20 MB",
+    "root_file_count": 33,
+    "raw_exists": false,
+    "processed_exists": false,
+    "dataset_repr": "PubMed()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          19717,
+          500
+        ],
+        "dtype": "torch.float32",
+        "numel": 9858500,
+        "element_size": 4,
+        "memory_bytes": 39434000,
+        "memory_human": "37.61 MB",
+        "min": 0.0,
+        "max": 1.2633097171783447
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          88648
+        ],
+        "dtype": "torch.int64",
+        "numel": 177296,
+        "element_size": 8,
+        "memory_bytes": 1418368,
+        "memory_human": "1.35 MB",
+        "min": 0.0,
+        "max": 19716.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          19717
+        ],
+        "dtype": "torch.int64",
+        "numel": 19717,
+        "element_size": 8,
+        "memory_bytes": 157736,
+        "memory_human": "154.04 KB",
+        "min": 0.0,
+        "max": 2.0
+      },
+      "pos": null,
+      "num_nodes": 19717,
+      "num_edges": 88648,
+      "num_node_features": 500,
+      "is_undirected": true,
+      "has_isolated_nodes": false,
+      "has_self_loops": false,
+      "masks": {
+        "train_mask": {
+          "shape": [
+            19717
+          ],
+          "dtype": "torch.bool",
+          "numel": 19717,
+          "element_size": 1,
+          "memory_bytes": 19717,
+          "memory_human": "19.25 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 60
+        },
+        "val_mask": {
+          "shape": [
+            19717
+          ],
+          "dtype": "torch.bool",
+          "numel": 19717,
+          "element_size": 1,
+          "memory_bytes": 19717,
+          "memory_human": "19.25 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 500
+        },
+        "test_mask": {
+          "shape": [
+            19717
+          ],
+          "dtype": "torch.bool",
+          "numel": 19717,
+          "element_size": 1,
+          "memory_bytes": 19717,
+          "memory_human": "19.25 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 1000
+        }
+      },
+      "num_labels_total": 19717,
+      "num_classes_approx": 3,
+      "unique_labels_count": 3,
+      "keys": [
+        "edge_index",
+        "y",
+        "test_mask",
+        "val_mask",
+        "x",
+        "train_mask"
+      ]
+    }
+  },
+  {
+    "name": "Amazon-Computers",
+    "loader": "Amazon",
+    "root": "data/Amazon",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 125882158,
+    "root_size_human": "120.05 MB",
+    "root_file_count": 8,
+    "raw_exists": false,
+    "processed_exists": false,
+    "dataset_repr": "AmazonComputers()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          13752,
+          767
+        ],
+        "dtype": "torch.float32",
+        "numel": 10547784,
+        "element_size": 4,
+        "memory_bytes": 42191136,
+        "memory_human": "40.24 MB",
+        "min": 0.0,
+        "max": 1.0
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          491722
+        ],
+        "dtype": "torch.int64",
+        "numel": 983444,
+        "element_size": 8,
+        "memory_bytes": 7867552,
+        "memory_human": "7.50 MB",
+        "min": 0.0,
+        "max": 13751.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          13752
+        ],
+        "dtype": "torch.int64",
+        "numel": 13752,
+        "element_size": 8,
+        "memory_bytes": 110016,
+        "memory_human": "107.44 KB",
+        "min": 0.0,
+        "max": 9.0
+      },
+      "pos": null,
+      "num_nodes": 13752,
+      "num_edges": 491722,
+      "num_node_features": 767,
+      "is_undirected": true,
+      "has_isolated_nodes": true,
+      "has_self_loops": false,
+      "masks": {},
+      "num_labels_total": 13752,
+      "num_classes_approx": 10,
+      "unique_labels_count": 10,
+      "keys": [
+        "edge_index",
+        "x",
+        "y"
+      ]
+    }
+  },
+  {
+    "name": "Amazon-Photo",
+    "loader": "Amazon",
+    "root": "data/Amazon",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 125882158,
+    "root_size_human": "120.05 MB",
+    "root_file_count": 8,
+    "raw_exists": false,
+    "processed_exists": false,
+    "dataset_repr": "AmazonPhoto()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          7650,
+          745
+        ],
+        "dtype": "torch.float32",
+        "numel": 5699250,
+        "element_size": 4,
+        "memory_bytes": 22797000,
+        "memory_human": "21.74 MB",
+        "min": 0.0,
+        "max": 1.0
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          238162
+        ],
+        "dtype": "torch.int64",
+        "numel": 476324,
+        "element_size": 8,
+        "memory_bytes": 3810592,
+        "memory_human": "3.63 MB",
+        "min": 0.0,
+        "max": 7649.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          7650
+        ],
+        "dtype": "torch.int64",
+        "numel": 7650,
+        "element_size": 8,
+        "memory_bytes": 61200,
+        "memory_human": "59.77 KB",
+        "min": 0.0,
+        "max": 7.0
+      },
+      "pos": null,
+      "num_nodes": 7650,
+      "num_edges": 238162,
+      "num_node_features": 745,
+      "is_undirected": true,
+      "has_isolated_nodes": true,
+      "has_self_loops": false,
+      "masks": {},
+      "num_labels_total": 7650,
+      "num_classes_approx": 8,
+      "unique_labels_count": 8,
+      "keys": [
+        "edge_index",
+        "y",
+        "x"
+      ]
+    }
+  },
+  {
+    "name": "ogbn-arxiv",
+    "loader": "OGB",
+    "root": "data/OGB",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 191279745,
+    "root_size_human": "182.42 MB",
+    "root_file_count": 16,
+    "raw_exists": false,
+    "processed_exists": false,
+    "split_idx": {
+      "train": [
+        90941
+      ],
+      "valid": [
+        29799
+      ],
+      "test": [
+        48603
+      ]
+    },
+    "split_sizes": {
+      "train": 90941,
+      "valid": 29799,
+      "test": 48603
+    },
+    "dataset_repr": "PygNodePropPredDataset()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          169343,
+          128
+        ],
+        "dtype": "torch.float32",
+        "numel": 21675904,
+        "element_size": 4,
+        "memory_bytes": 86703616,
+        "memory_human": "82.69 MB",
+        "min": -1.3888649940490723,
+        "max": 1.6387439966201782
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          1166243
+        ],
+        "dtype": "torch.int64",
+        "numel": 2332486,
+        "element_size": 8,
+        "memory_bytes": 18659888,
+        "memory_human": "17.80 MB",
+        "min": 0.0,
+        "max": 169342.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          169343,
+          1
+        ],
+        "dtype": "torch.int64",
+        "numel": 169343,
+        "element_size": 8,
+        "memory_bytes": 1354744,
+        "memory_human": "1.29 MB",
+        "min": 0.0,
+        "max": 39.0
+      },
+      "pos": null,
+      "num_nodes": 169343,
+      "num_edges": 1166243,
+      "num_node_features": 128,
+      "is_undirected": false,
+      "has_isolated_nodes": false,
+      "has_self_loops": false,
+      "masks": {},
+      "num_labels_total": 169343,
+      "num_classes_approx": 40,
+      "unique_labels_count": 40,
+      "keys": [
+        "edge_index",
+        "node_year",
+        "x",
+        "num_nodes",
+        "y"
+      ]
+    }
+  },
+  {
+    "name": "Reddit2",
+    "loader": "Reddit2",
+    "root": "data/Reddit2",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 2126637398,
+    "root_size_human": "1.98 GB",
+    "root_file_count": 7,
+    "raw_exists": true,
+    "processed_exists": true,
+    "dataset_repr": "Reddit2()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          232965,
+          602
+        ],
+        "dtype": "torch.float32",
+        "numel": 140244930,
+        "element_size": 4,
+        "memory_bytes": 560979720,
+        "memory_human": "534.99 MB",
+        "min": -0.2685970366001129,
+        "max": 22373.0
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          23213838
+        ],
+        "dtype": "torch.int64",
+        "numel": 46427676,
+        "element_size": 8,
+        "memory_bytes": 371421408,
+        "memory_human": "354.22 MB",
+        "min": 0.0,
+        "max": 232964.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          232965
+        ],
+        "dtype": "torch.int64",
+        "numel": 232965,
+        "element_size": 8,
+        "memory_bytes": 1863720,
+        "memory_human": "1.78 MB",
+        "min": 0.0,
+        "max": 40.0
+      },
+      "pos": null,
+      "num_nodes": 232965,
+      "num_edges": 23213838,
+      "num_node_features": 602,
+      "is_undirected": true,
+      "has_isolated_nodes": true,
+      "has_self_loops": false,
+      "masks": {
+        "train_mask": {
+          "shape": [
+            232965
+          ],
+          "dtype": "torch.bool",
+          "numel": 232965,
+          "element_size": 1,
+          "memory_bytes": 232965,
+          "memory_human": "227.50 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 153932
+        },
+        "val_mask": {
+          "shape": [
+            232965
+          ],
+          "dtype": "torch.bool",
+          "numel": 232965,
+          "element_size": 1,
+          "memory_bytes": 232965,
+          "memory_human": "227.50 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 23699
+        },
+        "test_mask": {
+          "shape": [
+            232965
+          ],
+          "dtype": "torch.bool",
+          "numel": 232965,
+          "element_size": 1,
+          "memory_bytes": 232965,
+          "memory_human": "227.50 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 55334
+        }
+      },
+      "num_labels_total": 232965,
+      "num_classes_approx": 41,
+      "unique_labels_count": 41,
+      "keys": [
+        "y",
+        "x",
+        "train_mask",
+        "val_mask",
+        "edge_index",
+        "test_mask"
+      ]
+    }
+  },
+  {
+    "name": "Yelp-Graph",
+    "loader": "Yelp",
+    "root": "data/YelpGraph",
+    "status": "ok",
+    "error": null,
+    "torch_version": "2.12.0+cpu",
+    "root_exists": true,
+    "root_size_bytes": 3507548848,
+    "root_size_human": "3.27 GB",
+    "root_file_count": 7,
+    "raw_exists": true,
+    "processed_exists": true,
+    "dataset_repr": "Yelp()",
+    "dataset_len": 1,
+    "data": {
+      "x": {
+        "shape": [
+          716847,
+          300
+        ],
+        "dtype": "torch.float32",
+        "numel": 215054100,
+        "element_size": 4,
+        "memory_bytes": 860216400,
+        "memory_human": "820.37 MB",
+        "min": -4.861669540405273,
+        "max": 4.857534885406494
+      },
+      "edge_index": {
+        "shape": [
+          2,
+          13954819
+        ],
+        "dtype": "torch.int64",
+        "numel": 27909638,
+        "element_size": 8,
+        "memory_bytes": 223277104,
+        "memory_human": "212.93 MB",
+        "min": 0.0,
+        "max": 716846.0
+      },
+      "edge_attr": null,
+      "y": {
+        "shape": [
+          716847,
+          100
+        ],
+        "dtype": "torch.float32",
+        "numel": 71684700,
+        "element_size": 4,
+        "memory_bytes": 286738800,
+        "memory_human": "273.46 MB",
+        "min": 0.0,
+        "max": 1.0
+      },
+      "pos": null,
+      "num_nodes": 716847,
+      "num_edges": 13954819,
+      "num_node_features": 300,
+      "is_undirected": true,
+      "has_isolated_nodes": false,
+      "has_self_loops": true,
+      "masks": {
+        "train_mask": {
+          "shape": [
+            716847
+          ],
+          "dtype": "torch.bool",
+          "numel": 716847,
+          "element_size": 1,
+          "memory_bytes": 716847,
+          "memory_human": "700.05 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 537635
+        },
+        "val_mask": {
+          "shape": [
+            716847
+          ],
+          "dtype": "torch.bool",
+          "numel": 716847,
+          "element_size": 1,
+          "memory_bytes": 716847,
+          "memory_human": "700.05 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 107527
+        },
+        "test_mask": {
+          "shape": [
+            716847
+          ],
+          "dtype": "torch.bool",
+          "numel": 716847,
+          "element_size": 1,
+          "memory_bytes": 716847,
+          "memory_human": "700.05 KB",
+          "min": 0.0,
+          "max": 1.0,
+          "true_count": 71685
+        }
+      },
+      "num_labels_total": 71684700,
+      "num_classes_approx": 2,
+      "unique_labels_count": 2,
+      "keys": [
+        "test_mask",
+        "val_mask",
+        "train_mask",
+        "edge_index",
+        "y",
+        "x"
+      ]
+    }
+  }
+]

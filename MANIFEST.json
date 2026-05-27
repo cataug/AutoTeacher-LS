@@ -1,0 +1,2445 @@
+{
+  "project": "AutoTeacher-LS",
+  "created_at": "2026-05-27T09:17:47",
+  "source_root": "C:\\Users\\ivan\\WORK\\workshops\\ICDM\\Embed",
+  "destination_root": "C:\\Users\\ivan\\WORK\\workshops\\ICDM\\Embed\\AutoTeacher-LS-github",
+  "max_file_mb": 25,
+  "include_selected_npy": false,
+  "include_comparison_results": true,
+  "included_count": 405,
+  "skipped_count": 2244,
+  "included_total_size_bytes": 10933516,
+  "included_total_size_human": "10.43 MB",
+  "included_files": [
+    {
+      "path": "Downloading.ipynb",
+      "size_bytes": 84237,
+      "size_human": "82.26 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Experiments2.ipynb",
+      "size_bytes": 79578,
+      "size_human": "77.71 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Experiments3.ipynb",
+      "size_bytes": 75629,
+      "size_human": "73.86 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Experiments4.ipynb",
+      "size_bytes": 194128,
+      "size_human": "189.58 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Experiments5.ipynb",
+      "size_bytes": 196943,
+      "size_human": "192.33 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Experiments6.ipynb",
+      "size_bytes": 198219,
+      "size_human": "193.57 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Experimnets1.ipynb",
+      "size_bytes": 101475,
+      "size_human": "99.10 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Results.ipynb",
+      "size_bytes": 3716773,
+      "size_human": "3.54 MB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "Untitled.ipynb",
+      "size_bytes": 203439,
+      "size_human": "198.67 KB",
+      "reason": "included top-level notebook"
+    },
+    {
+      "path": "coreset_results\\all_results_partial.csv",
+      "size_bytes": 39064,
+      "size_human": "38.15 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\combined_coreset_results.xlsx",
+      "size_bytes": 57303,
+      "size_human": "55.96 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\all_results.csv",
+      "size_bytes": 307675,
+      "size_human": "300.46 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\all_results_partial.csv",
+      "size_bytes": 307675,
+      "size_human": "300.46 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\combined_auto_teacher_results.xlsx",
+      "size_bytes": 253185,
+      "size_human": "247.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\all_results.csv",
+      "size_bytes": 321532,
+      "size_human": "314.00 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\all_results_partial.csv",
+      "size_bytes": 321532,
+      "size_human": "314.00 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\combined_auto_teacher_ls_results.xlsx",
+      "size_bytes": 278137,
+      "size_human": "271.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\all_results.csv",
+      "size_bytes": 298166,
+      "size_human": "291.18 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\all_results_partial.csv",
+      "size_bytes": 158918,
+      "size_human": "155.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\combined_fast_no_facility_results.xlsx",
+      "size_bytes": 232378,
+      "size_human": "226.93 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\all_results_partial.csv",
+      "size_bytes": 39969,
+      "size_human": "39.03 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\combined_teacher_proto_results.xlsx",
+      "size_bytes": 44844,
+      "size_human": "43.79 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "_dataset_reports\\Amazon_Computers.json",
+      "size_bytes": 1586,
+      "size_human": "1.55 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Amazon_Computers.log",
+      "size_bytes": 1588,
+      "size_human": "1.55 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Amazon_Photo.json",
+      "size_bytes": 1567,
+      "size_human": "1.53 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Amazon_Photo.log",
+      "size_bytes": 1569,
+      "size_human": "1.53 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\CiteSeer.json",
+      "size_bytes": 2532,
+      "size_human": "2.47 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\CiteSeer.log",
+      "size_bytes": 2534,
+      "size_human": "2.47 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Cora.json",
+      "size_bytes": 2526,
+      "size_human": "2.47 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Cora.log",
+      "size_bytes": 2528,
+      "size_human": "2.47 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\dataset_structure_report.json",
+      "size_bytes": 19572,
+      "size_human": "19.11 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\ogbn_arxiv.json",
+      "size_bytes": 1898,
+      "size_human": "1.85 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\ogbn_arxiv.log",
+      "size_bytes": 2266,
+      "size_human": "2.21 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\PubMed.json",
+      "size_bytes": 2562,
+      "size_human": "2.50 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\PubMed.log",
+      "size_bytes": 2564,
+      "size_human": "2.50 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Reddit2.json",
+      "size_bytes": 2603,
+      "size_human": "2.54 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Reddit2.log",
+      "size_bytes": 2605,
+      "size_human": "2.54 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Yelp_Graph.json",
+      "size_bytes": 2633,
+      "size_human": "2.57 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_dataset_reports\\Yelp_Graph.log",
+      "size_bytes": 2635,
+      "size_human": "2.57 KB",
+      "reason": "included utility/report directory _dataset_reports"
+    },
+    {
+      "path": "_download_scripts\\download_Amazon_Computers.py",
+      "size_bytes": 702,
+      "size_human": "702.00 B",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_download_scripts\\download_Amazon_Photo.py",
+      "size_bytes": 690,
+      "size_human": "690.00 B",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_download_scripts\\download_reddit2.py",
+      "size_bytes": 1381,
+      "size_human": "1.35 KB",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_download_scripts\\download_reddit2_log.txt",
+      "size_bytes": 1206,
+      "size_human": "1.18 KB",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_download_scripts\\download_yelp_graph.py",
+      "size_bytes": 1634,
+      "size_human": "1.60 KB",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_download_scripts\\download_yelp_graph_log.txt",
+      "size_bytes": 1315,
+      "size_human": "1.28 KB",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_download_scripts\\log_Amazon_Computers.txt",
+      "size_bytes": 504,
+      "size_human": "504.00 B",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_download_scripts\\log_Amazon_Photo.txt",
+      "size_bytes": 488,
+      "size_human": "488.00 B",
+      "reason": "included utility/report directory _download_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_Amazon_Computers.py",
+      "size_bytes": 6642,
+      "size_human": "6.49 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_Amazon_Photo.py",
+      "size_bytes": 6626,
+      "size_human": "6.47 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_CiteSeer.py",
+      "size_bytes": 6651,
+      "size_human": "6.50 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_Cora.py",
+      "size_bytes": 6635,
+      "size_human": "6.48 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_ogbn_arxiv.py",
+      "size_bytes": 6605,
+      "size_human": "6.45 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_PubMed.py",
+      "size_bytes": 6643,
+      "size_human": "6.49 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_Reddit2.py",
+      "size_bytes": 6607,
+      "size_human": "6.45 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "_inspect_scripts\\inspect_Yelp_Graph.py",
+      "size_bytes": 6621,
+      "size_human": "6.47 KB",
+      "reason": "included utility/report directory _inspect_scripts"
+    },
+    {
+      "path": "coreset_results\\Amazon-Computers\\dataset_info.json",
+      "size_bytes": 685,
+      "size_human": "685.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Amazon-Computers\\partial_results.csv",
+      "size_bytes": 9329,
+      "size_human": "9.11 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Amazon-Computers\\results.csv",
+      "size_bytes": 9329,
+      "size_human": "9.11 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Amazon-Photo\\dataset_info.json",
+      "size_bytes": 672,
+      "size_human": "672.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Amazon-Photo\\partial_results.csv",
+      "size_bytes": 9232,
+      "size_human": "9.02 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Amazon-Photo\\results.csv",
+      "size_bytes": 9232,
+      "size_human": "9.02 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\CiteSeer\\dataset_info.json",
+      "size_bytes": 673,
+      "size_human": "673.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\CiteSeer\\partial_results.csv",
+      "size_bytes": 7604,
+      "size_human": "7.43 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\CiteSeer\\results.csv",
+      "size_bytes": 7604,
+      "size_human": "7.43 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Cora\\dataset_info.json",
+      "size_bytes": 660,
+      "size_human": "660.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Cora\\partial_results.csv",
+      "size_bytes": 7466,
+      "size_human": "7.29 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\Cora\\results.csv",
+      "size_bytes": 7466,
+      "size_human": "7.29 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\ogbn-arxiv\\dataset_info.json",
+      "size_bytes": 620,
+      "size_human": "620.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\ogbn-arxiv\\partial_results.csv",
+      "size_bytes": 5416,
+      "size_human": "5.29 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\PubMed\\dataset_info.json",
+      "size_bytes": 666,
+      "size_human": "666.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\PubMed\\partial_results.csv",
+      "size_bytes": 7341,
+      "size_human": "7.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results\\PubMed\\results.csv",
+      "size_bytes": 7341,
+      "size_human": "7.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\dataset_info.json",
+      "size_bytes": 896,
+      "size_human": "896.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2315,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2249,
+      "size_human": "2.20 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2308,
+      "size_human": "2.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2309,
+      "size_human": "2.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2276,
+      "size_human": "2.22 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\partial_results.csv",
+      "size_bytes": 21497,
+      "size_human": "20.99 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_42\\results.csv",
+      "size_bytes": 21497,
+      "size_human": "20.99 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\dataset_info.json",
+      "size_bytes": 897,
+      "size_human": "897.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2309,
+      "size_human": "2.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2216,
+      "size_human": "2.16 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2309,
+      "size_human": "2.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2308,
+      "size_human": "2.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2327,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\partial_results.csv",
+      "size_bytes": 21517,
+      "size_human": "21.01 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_43\\results.csv",
+      "size_bytes": 21517,
+      "size_human": "21.01 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\dataset_info.json",
+      "size_bytes": 883,
+      "size_human": "883.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2294,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2298,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2292,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2312,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2296,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\partial_results.csv",
+      "size_bytes": 20957,
+      "size_human": "20.47 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Computers\\seed_44\\results.csv",
+      "size_bytes": 20957,
+      "size_human": "20.47 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\dataset_info.json",
+      "size_bytes": 888,
+      "size_human": "888.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2286,
+      "size_human": "2.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2288,
+      "size_human": "2.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2274,
+      "size_human": "2.22 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2294,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2255,
+      "size_human": "2.20 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\partial_results.csv",
+      "size_bytes": 21236,
+      "size_human": "20.74 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_42\\results.csv",
+      "size_bytes": 21236,
+      "size_human": "20.74 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2291,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2256,
+      "size_human": "2.20 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2323,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2226,
+      "size_human": "2.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2329,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\partial_results.csv",
+      "size_bytes": 21289,
+      "size_human": "20.79 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_43\\results.csv",
+      "size_bytes": 21289,
+      "size_human": "20.79 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2276,
+      "size_human": "2.22 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2326,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2311,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2313,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2296,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\partial_results.csv",
+      "size_bytes": 21508,
+      "size_human": "21.00 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Amazon-Photo\\seed_44\\results.csv",
+      "size_bytes": 21508,
+      "size_human": "21.00 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\dataset_info.json",
+      "size_bytes": 886,
+      "size_human": "886.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2257,
+      "size_human": "2.20 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2246,
+      "size_human": "2.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2315,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2295,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2326,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\partial_results.csv",
+      "size_bytes": 21055,
+      "size_human": "20.56 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_42\\results.csv",
+      "size_bytes": 21055,
+      "size_human": "20.56 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2226,
+      "size_human": "2.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2243,
+      "size_human": "2.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2224,
+      "size_human": "2.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2226,
+      "size_human": "2.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2247,
+      "size_human": "2.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\partial_results.csv",
+      "size_bytes": 20807,
+      "size_human": "20.32 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_43\\results.csv",
+      "size_bytes": 20807,
+      "size_human": "20.32 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\dataset_info.json",
+      "size_bytes": 886,
+      "size_human": "886.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2336,
+      "size_human": "2.28 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2314,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2279,
+      "size_human": "2.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2331,
+      "size_human": "2.28 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2312,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\partial_results.csv",
+      "size_bytes": 21205,
+      "size_human": "20.71 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\CiteSeer\\seed_44\\results.csv",
+      "size_bytes": 21205,
+      "size_human": "20.71 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\dataset_info.json",
+      "size_bytes": 878,
+      "size_human": "878.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2262,
+      "size_human": "2.21 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2243,
+      "size_human": "2.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2262,
+      "size_human": "2.21 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2315,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2329,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\partial_results.csv",
+      "size_bytes": 20812,
+      "size_human": "20.32 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_42\\results.csv",
+      "size_bytes": 20812,
+      "size_human": "20.32 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\dataset_info.json",
+      "size_bytes": 880,
+      "size_human": "880.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2273,
+      "size_human": "2.22 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2225,
+      "size_human": "2.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2228,
+      "size_human": "2.18 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2245,
+      "size_human": "2.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2249,
+      "size_human": "2.20 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\partial_results.csv",
+      "size_bytes": 20524,
+      "size_human": "20.04 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_43\\results.csv",
+      "size_bytes": 20524,
+      "size_human": "20.04 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\dataset_info.json",
+      "size_bytes": 880,
+      "size_human": "880.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2271,
+      "size_human": "2.22 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2243,
+      "size_human": "2.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2280,
+      "size_human": "2.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2240,
+      "size_human": "2.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2276,
+      "size_human": "2.22 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\partial_results.csv",
+      "size_bytes": 20545,
+      "size_human": "20.06 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\Cora\\seed_44\\results.csv",
+      "size_bytes": 20545,
+      "size_human": "20.06 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2292,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2324,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2310,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2324,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2325,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\partial_results.csv",
+      "size_bytes": 21184,
+      "size_human": "20.69 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_42\\results.csv",
+      "size_bytes": 21184,
+      "size_human": "20.69 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\dataset_info.json",
+      "size_bytes": 888,
+      "size_human": "888.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2292,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2288,
+      "size_human": "2.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2291,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2310,
+      "size_human": "2.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2308,
+      "size_human": "2.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\partial_results.csv",
+      "size_bytes": 20963,
+      "size_human": "20.47 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_43\\results.csv",
+      "size_bytes": 20963,
+      "size_human": "20.47 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\dataset_info.json",
+      "size_bytes": 891,
+      "size_human": "891.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\leaderboard_auto_r0.05.json",
+      "size_bytes": 2290,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\leaderboard_auto_r0.10.json",
+      "size_bytes": 2326,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\leaderboard_auto_r0.20.json",
+      "size_bytes": 2289,
+      "size_human": "2.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\leaderboard_auto_r0.30.json",
+      "size_bytes": 2308,
+      "size_human": "2.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\leaderboard_auto_r0.50.json",
+      "size_bytes": 2322,
+      "size_human": "2.27 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\partial_results.csv",
+      "size_bytes": 21284,
+      "size_human": "20.79 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher\\PubMed\\seed_44\\results.csv",
+      "size_bytes": 21284,
+      "size_human": "20.79 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\dataset_info.json",
+      "size_bytes": 897,
+      "size_human": "897.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3686,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3605,
+      "size_human": "3.52 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3700,
+      "size_human": "3.61 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3696,
+      "size_human": "3.61 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3706,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\partial_results.csv",
+      "size_bytes": 22493,
+      "size_human": "21.97 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_42\\results.csv",
+      "size_bytes": 22493,
+      "size_human": "21.97 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\dataset_info.json",
+      "size_bytes": 897,
+      "size_human": "897.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3671,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3631,
+      "size_human": "3.55 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3657,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3689,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3643,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\partial_results.csv",
+      "size_bytes": 22513,
+      "size_human": "21.99 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_43\\results.csv",
+      "size_bytes": 22513,
+      "size_human": "21.99 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\dataset_info.json",
+      "size_bytes": 884,
+      "size_human": "884.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3638,
+      "size_human": "3.55 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3712,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3666,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3637,
+      "size_human": "3.55 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3638,
+      "size_human": "3.55 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\partial_results.csv",
+      "size_bytes": 21906,
+      "size_human": "21.39 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Computers\\seed_44\\results.csv",
+      "size_bytes": 21906,
+      "size_human": "21.39 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3665,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3645,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3660,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3680,
+      "size_human": "3.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3642,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\partial_results.csv",
+      "size_bytes": 22541,
+      "size_human": "22.01 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_42\\results.csv",
+      "size_bytes": 22541,
+      "size_human": "22.01 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3643,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3665,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3656,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3651,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3715,
+      "size_human": "3.63 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\partial_results.csv",
+      "size_bytes": 22369,
+      "size_human": "21.84 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_43\\results.csv",
+      "size_bytes": 22369,
+      "size_human": "21.84 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3680,
+      "size_human": "3.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3658,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3658,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3683,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3676,
+      "size_human": "3.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\partial_results.csv",
+      "size_bytes": 22369,
+      "size_human": "21.84 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Amazon-Photo\\seed_44\\results.csv",
+      "size_bytes": 22369,
+      "size_human": "21.84 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\dataset_info.json",
+      "size_bytes": 886,
+      "size_human": "886.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3653,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3722,
+      "size_human": "3.63 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3707,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3683,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3652,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\partial_results.csv",
+      "size_bytes": 22174,
+      "size_human": "21.65 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_42\\results.csv",
+      "size_bytes": 22174,
+      "size_human": "21.65 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3628,
+      "size_human": "3.54 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3635,
+      "size_human": "3.55 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3651,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3665,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3647,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\partial_results.csv",
+      "size_bytes": 22187,
+      "size_human": "21.67 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_43\\results.csv",
+      "size_bytes": 22187,
+      "size_human": "21.67 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\dataset_info.json",
+      "size_bytes": 886,
+      "size_human": "886.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3618,
+      "size_human": "3.53 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3655,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3656,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3689,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3648,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\partial_results.csv",
+      "size_bytes": 22107,
+      "size_human": "21.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\CiteSeer\\seed_44\\results.csv",
+      "size_bytes": 22107,
+      "size_human": "21.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\dataset_info.json",
+      "size_bytes": 877,
+      "size_human": "877.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3603,
+      "size_human": "3.52 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3669,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3669,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3708,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3722,
+      "size_human": "3.63 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\partial_results.csv",
+      "size_bytes": 22028,
+      "size_human": "21.51 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_42\\results.csv",
+      "size_bytes": 22028,
+      "size_human": "21.51 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\dataset_info.json",
+      "size_bytes": 880,
+      "size_human": "880.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3646,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3642,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3655,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3685,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3669,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\partial_results.csv",
+      "size_bytes": 21932,
+      "size_human": "21.42 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_43\\results.csv",
+      "size_bytes": 21932,
+      "size_human": "21.42 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\dataset_info.json",
+      "size_bytes": 880,
+      "size_human": "880.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3641,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3635,
+      "size_human": "3.55 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3709,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3650,
+      "size_human": "3.56 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3655,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\partial_results.csv",
+      "size_bytes": 21943,
+      "size_human": "21.43 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\Cora\\seed_44\\results.csv",
+      "size_bytes": 21943,
+      "size_human": "21.43 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3651,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3681,
+      "size_human": "3.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3709,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3682,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3689,
+      "size_human": "3.60 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\partial_results.csv",
+      "size_bytes": 22136,
+      "size_human": "21.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_42\\results.csv",
+      "size_bytes": 22136,
+      "size_human": "21.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3676,
+      "size_human": "3.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3692,
+      "size_human": "3.61 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3706,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3710,
+      "size_human": "3.62 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3671,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\partial_results.csv",
+      "size_bytes": 22173,
+      "size_human": "21.65 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_43\\results.csv",
+      "size_bytes": 22173,
+      "size_human": "21.65 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\leaderboard_auto_ls_r0.05.json",
+      "size_bytes": 3671,
+      "size_human": "3.58 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\leaderboard_auto_ls_r0.10.json",
+      "size_bytes": 3678,
+      "size_human": "3.59 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\leaderboard_auto_ls_r0.20.json",
+      "size_bytes": 3637,
+      "size_human": "3.55 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\leaderboard_auto_ls_r0.30.json",
+      "size_bytes": 3656,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\leaderboard_auto_ls_r0.50.json",
+      "size_bytes": 3657,
+      "size_human": "3.57 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\partial_results.csv",
+      "size_bytes": 22183,
+      "size_human": "21.66 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_auto_teacher_ls\\PubMed\\seed_44\\results.csv",
+      "size_bytes": 22183,
+      "size_human": "21.66 KB",
+      "reason": "included main AutoTeacher-LS result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Computers_class_balance_l1.pdf",
+      "size_bytes": 17731,
+      "size_human": "17.32 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Computers_coverage_mean_cos_dist.pdf",
+      "size_bytes": 18770,
+      "size_human": "18.33 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Computers_selected_diversity_proxy.pdf",
+      "size_bytes": 18126,
+      "size_human": "17.70 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Computers_selection_time_sec.pdf",
+      "size_bytes": 17661,
+      "size_human": "17.25 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Computers_test_acc.pdf",
+      "size_bytes": 18657,
+      "size_human": "18.22 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Computers_test_f1_macro.pdf",
+      "size_bytes": 18703,
+      "size_human": "18.26 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Photo_class_balance_l1.pdf",
+      "size_bytes": 18112,
+      "size_human": "17.69 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Photo_coverage_mean_cos_dist.pdf",
+      "size_bytes": 19040,
+      "size_human": "18.59 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Photo_selected_diversity_proxy.pdf",
+      "size_bytes": 18391,
+      "size_human": "17.96 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Photo_selection_time_sec.pdf",
+      "size_bytes": 18891,
+      "size_human": "18.45 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Photo_test_acc.pdf",
+      "size_bytes": 19308,
+      "size_human": "18.86 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Amazon-Photo_test_f1_macro.pdf",
+      "size_bytes": 19410,
+      "size_human": "18.96 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\CiteSeer_class_balance_l1.pdf",
+      "size_bytes": 17714,
+      "size_human": "17.30 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\CiteSeer_coverage_mean_cos_dist.pdf",
+      "size_bytes": 17724,
+      "size_human": "17.31 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\CiteSeer_selected_diversity_proxy.pdf",
+      "size_bytes": 18608,
+      "size_human": "18.17 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\CiteSeer_selection_time_sec.pdf",
+      "size_bytes": 17575,
+      "size_human": "17.16 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\CiteSeer_test_acc.pdf",
+      "size_bytes": 18532,
+      "size_human": "18.10 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\CiteSeer_test_f1_macro.pdf",
+      "size_bytes": 18050,
+      "size_human": "17.63 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Cora_class_balance_l1.pdf",
+      "size_bytes": 17243,
+      "size_human": "16.84 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Cora_coverage_mean_cos_dist.pdf",
+      "size_bytes": 17274,
+      "size_human": "16.87 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Cora_selected_diversity_proxy.pdf",
+      "size_bytes": 18115,
+      "size_human": "17.69 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Cora_selection_time_sec.pdf",
+      "size_bytes": 17551,
+      "size_human": "17.14 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Cora_test_acc.pdf",
+      "size_bytes": 18062,
+      "size_human": "17.64 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\Cora_test_f1_macro.pdf",
+      "size_bytes": 18093,
+      "size_human": "17.67 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\PubMed_class_balance_l1.pdf",
+      "size_bytes": 17645,
+      "size_human": "17.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\PubMed_coverage_mean_cos_dist.pdf",
+      "size_bytes": 18114,
+      "size_human": "17.69 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\PubMed_selected_diversity_proxy.pdf",
+      "size_bytes": 18387,
+      "size_human": "17.96 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\PubMed_selection_time_sec.pdf",
+      "size_bytes": 17938,
+      "size_human": "17.52 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\PubMed_test_acc.pdf",
+      "size_bytes": 18646,
+      "size_human": "18.21 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\plots\\PubMed_test_f1_macro.pdf",
+      "size_bytes": 18717,
+      "size_human": "18.28 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_42\\dataset_info.json",
+      "size_bytes": 897,
+      "size_human": "897.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_42\\partial_results.csv",
+      "size_bytes": 20691,
+      "size_human": "20.21 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_42\\results.csv",
+      "size_bytes": 20691,
+      "size_human": "20.21 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_43\\dataset_info.json",
+      "size_bytes": 897,
+      "size_human": "897.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_43\\partial_results.csv",
+      "size_bytes": 20716,
+      "size_human": "20.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_43\\results.csv",
+      "size_bytes": 20716,
+      "size_human": "20.23 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_44\\dataset_info.json",
+      "size_bytes": 884,
+      "size_human": "884.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_44\\partial_results.csv",
+      "size_bytes": 20131,
+      "size_human": "19.66 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Computers\\seed_44\\results.csv",
+      "size_bytes": 20131,
+      "size_human": "19.66 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_42\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_42\\partial_results.csv",
+      "size_bytes": 20582,
+      "size_human": "20.10 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_42\\results.csv",
+      "size_bytes": 20582,
+      "size_human": "20.10 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_43\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_43\\partial_results.csv",
+      "size_bytes": 20583,
+      "size_human": "20.10 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_43\\results.csv",
+      "size_bytes": 20583,
+      "size_human": "20.10 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_44\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_44\\partial_results.csv",
+      "size_bytes": 20727,
+      "size_human": "20.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Amazon-Photo\\seed_44\\results.csv",
+      "size_bytes": 20727,
+      "size_human": "20.24 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_42\\dataset_info.json",
+      "size_bytes": 886,
+      "size_human": "886.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_42\\partial_results.csv",
+      "size_bytes": 20332,
+      "size_human": "19.86 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_42\\results.csv",
+      "size_bytes": 20332,
+      "size_human": "19.86 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_43\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_43\\partial_results.csv",
+      "size_bytes": 20456,
+      "size_human": "19.98 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_43\\results.csv",
+      "size_bytes": 20456,
+      "size_human": "19.98 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_44\\dataset_info.json",
+      "size_bytes": 886,
+      "size_human": "886.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_44\\partial_results.csv",
+      "size_bytes": 20189,
+      "size_human": "19.72 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\CiteSeer\\seed_44\\results.csv",
+      "size_bytes": 20189,
+      "size_human": "19.72 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_42\\dataset_info.json",
+      "size_bytes": 878,
+      "size_human": "878.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_42\\partial_results.csv",
+      "size_bytes": 19783,
+      "size_human": "19.32 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_42\\results.csv",
+      "size_bytes": 19783,
+      "size_human": "19.32 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_43\\dataset_info.json",
+      "size_bytes": 881,
+      "size_human": "881.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_43\\partial_results.csv",
+      "size_bytes": 20295,
+      "size_human": "19.82 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_43\\results.csv",
+      "size_bytes": 20295,
+      "size_human": "19.82 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_44\\dataset_info.json",
+      "size_bytes": 880,
+      "size_human": "880.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_44\\partial_results.csv",
+      "size_bytes": 20132,
+      "size_human": "19.66 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\Cora\\seed_44\\results.csv",
+      "size_bytes": 20132,
+      "size_human": "19.66 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_42\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_42\\partial_results.csv",
+      "size_bytes": 20286,
+      "size_human": "19.81 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_42\\results.csv",
+      "size_bytes": 20286,
+      "size_human": "19.81 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_43\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_43\\partial_results.csv",
+      "size_bytes": 20168,
+      "size_human": "19.70 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_43\\results.csv",
+      "size_bytes": 20168,
+      "size_human": "19.70 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_44\\dataset_info.json",
+      "size_bytes": 890,
+      "size_human": "890.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_44\\partial_results.csv",
+      "size_bytes": 20445,
+      "size_human": "19.97 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_fast_no_facility\\PubMed\\seed_44\\results.csv",
+      "size_bytes": 20445,
+      "size_human": "19.97 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\CiteSeer_class_balance_l1.pdf",
+      "size_bytes": 17756,
+      "size_human": "17.34 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\CiteSeer_coverage_mean_cos_dist.pdf",
+      "size_bytes": 17912,
+      "size_human": "17.49 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\CiteSeer_selected_diversity_proxy.pdf",
+      "size_bytes": 18631,
+      "size_human": "18.19 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\CiteSeer_test_acc.pdf",
+      "size_bytes": 18018,
+      "size_human": "17.60 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\CiteSeer_test_f1_macro.pdf",
+      "size_bytes": 18248,
+      "size_human": "17.82 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\Cora_class_balance_l1.pdf",
+      "size_bytes": 17339,
+      "size_human": "16.93 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\Cora_coverage_mean_cos_dist.pdf",
+      "size_bytes": 17415,
+      "size_human": "17.01 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\Cora_selected_diversity_proxy.pdf",
+      "size_bytes": 18144,
+      "size_human": "17.72 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\Cora_test_acc.pdf",
+      "size_bytes": 18201,
+      "size_human": "17.77 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\plots\\Cora_test_f1_macro.pdf",
+      "size_bytes": 18247,
+      "size_human": "17.82 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\CiteSeer\\seed_42\\dataset_info.json",
+      "size_bytes": 886,
+      "size_human": "886.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\CiteSeer\\seed_42\\partial_results.csv",
+      "size_bytes": 20349,
+      "size_human": "19.87 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\CiteSeer\\seed_42\\results.csv",
+      "size_bytes": 20349,
+      "size_human": "19.87 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\Cora\\seed_42\\dataset_info.json",
+      "size_bytes": 879,
+      "size_human": "879.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\Cora\\seed_42\\partial_results.csv",
+      "size_bytes": 20179,
+      "size_human": "19.71 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\Cora\\seed_42\\results.csv",
+      "size_bytes": 20179,
+      "size_human": "19.71 KB",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\PubMed\\seed_42\\dataset_info.json",
+      "size_bytes": 889,
+      "size_human": "889.00 B",
+      "reason": "included comparison result"
+    },
+    {
+      "path": "coreset_results_teacher_proto\\PubMed\\seed_42\\partial_results.csv",
+      "size_bytes": 7944,
+      "size_human": "7.76 KB",
+      "reason": "included comparison result"
+    }
+  ]
+}

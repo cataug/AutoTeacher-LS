@@ -1,0 +1,11 @@
+Downloading https://github.com/shchur/gnn-benchmark/raw/master/data/npz/amazon_electronics_photo.npz
+Processing...
+Done!
+================================================================================
+Downloading / processing: Amazon-Photo
+================================================================================
+Amazon-Photo OK
+Data(x=[7650, 745], edge_index=[2, 238162], y=[7650])
+x: torch.Size([7650, 745])
+edge_index: torch.Size([2, 238162])
+y: torch.Size([7650])

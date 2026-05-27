@@ -1,0 +1,92 @@
+{
+  "name": "ogbn-arxiv",
+  "loader": "OGB",
+  "root": "data/OGB",
+  "status": "ok",
+  "error": null,
+  "torch_version": "2.12.0+cpu",
+  "root_exists": true,
+  "root_size_bytes": 191279745,
+  "root_size_human": "182.42 MB",
+  "root_file_count": 16,
+  "raw_exists": false,
+  "processed_exists": false,
+  "split_idx": {
+    "train": [
+      90941
+    ],
+    "valid": [
+      29799
+    ],
+    "test": [
+      48603
+    ]
+  },
+  "split_sizes": {
+    "train": 90941,
+    "valid": 29799,
+    "test": 48603
+  },
+  "dataset_repr": "PygNodePropPredDataset()",
+  "dataset_len": 1,
+  "data": {
+    "x": {
+      "shape": [
+        169343,
+        128
+      ],
+      "dtype": "torch.float32",
+      "numel": 21675904,
+      "element_size": 4,
+      "memory_bytes": 86703616,
+      "memory_human": "82.69 MB",
+      "min": -1.3888649940490723,
+      "max": 1.6387439966201782
+    },
+    "edge_index": {
+      "shape": [
+        2,
+        1166243
+      ],
+      "dtype": "torch.int64",
+      "numel": 2332486,
+      "element_size": 8,
+      "memory_bytes": 18659888,
+      "memory_human": "17.80 MB",
+      "min": 0.0,
+      "max": 169342.0
+    },
+    "edge_attr": null,
+    "y": {
+      "shape": [
+        169343,
+        1
+      ],
+      "dtype": "torch.int64",
+      "numel": 169343,
+      "element_size": 8,
+      "memory_bytes": 1354744,
+      "memory_human": "1.29 MB",
+      "min": 0.0,
+      "max": 39.0
+    },
+    "pos": null,
+    "num_nodes": 169343,
+    "num_edges": 1166243,
+    "num_node_features": 128,
+    "is_undirected": false,
+    "has_isolated_nodes": false,
+    "has_self_loops": false,
+    "masks": {},
+    "num_labels_total": 169343,
+    "num_classes_approx": 40,
+    "unique_labels_count": 40,
+    "keys": [
+      "edge_index",
+      "node_year",
+      "x",
+      "num_nodes",
+      "y"
+    ]
+  }
+}

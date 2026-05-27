@@ -1,0 +1,25 @@
+Downloading https://drive.usercontent.google.com/download?id=1Juwx8HtDwSzmVIJ31ooVa1WljI4U5JnA&confirm=t
+Downloading https://drive.usercontent.google.com/download?id=1Zy6BZH_zLEjKlEFSduKE5tV9qqA_8VtM&confirm=t
+Downloading https://drive.usercontent.google.com/download?id=1VUcBGr0T0-klqerjAjxRmAqFuld_SMWU&confirm=t
+Downloading https://drive.usercontent.google.com/download?id=1NI5pa5Chpd-52eSmLW60OnB3WS5ikxq_&confirm=t
+Processing...
+Done!
+================================================================================
+Downloading Yelp Graph
+================================================================================
+Python: D:\Users\ivan\anaconda3\envs\coreset\python.exe
+torch: 2.12.0+cpu
+torch_geometric Yelp import: OK
+Dataset downloaded/processed.
+Dataset: Yelp()
+Data object loaded.
+Data(x=[716847, 300], edge_index=[2, 13954819], y=[716847, 100], train_mask=[716847], val_mask=[716847], test_mask=[716847])
+x: torch.Size([716847, 300])
+edge_index: torch.Size([2, 13954819])
+y: torch.Size([716847, 100])
+train_mask: torch.Size([716847])
+val_mask: torch.Size([716847])
+test_mask: torch.Size([716847])
+================================================================================
+Yelp Graph OK
+================================================================================

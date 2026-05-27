@@ -1,0 +1,406 @@
+path,size_bytes,size_human,reason
+Downloading.ipynb,84237,82.26 KB,included top-level notebook
+Experiments2.ipynb,79578,77.71 KB,included top-level notebook
+Experiments3.ipynb,75629,73.86 KB,included top-level notebook
+Experiments4.ipynb,194128,189.58 KB,included top-level notebook
+Experiments5.ipynb,196943,192.33 KB,included top-level notebook
+Experiments6.ipynb,198219,193.57 KB,included top-level notebook
+Experimnets1.ipynb,101475,99.10 KB,included top-level notebook
+Results.ipynb,3716773,3.54 MB,included top-level notebook
+Untitled.ipynb,203439,198.67 KB,included top-level notebook
+coreset_results\all_results_partial.csv,39064,38.15 KB,included comparison result
+coreset_results\combined_coreset_results.xlsx,57303,55.96 KB,included comparison result
+coreset_results_auto_teacher\all_results.csv,307675,300.46 KB,included comparison result
+coreset_results_auto_teacher\all_results_partial.csv,307675,300.46 KB,included comparison result
+coreset_results_auto_teacher\combined_auto_teacher_results.xlsx,253185,247.25 KB,included comparison result
+coreset_results_auto_teacher_ls\all_results.csv,321532,314.00 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\all_results_partial.csv,321532,314.00 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\combined_auto_teacher_ls_results.xlsx,278137,271.62 KB,included main AutoTeacher-LS result
+coreset_results_fast_no_facility\all_results.csv,298166,291.18 KB,included comparison result
+coreset_results_fast_no_facility\all_results_partial.csv,158918,155.19 KB,included comparison result
+coreset_results_fast_no_facility\combined_fast_no_facility_results.xlsx,232378,226.93 KB,included comparison result
+coreset_results_teacher_proto\all_results_partial.csv,39969,39.03 KB,included comparison result
+coreset_results_teacher_proto\combined_teacher_proto_results.xlsx,44844,43.79 KB,included comparison result
+_dataset_reports\Amazon_Computers.json,1586,1.55 KB,included utility/report directory _dataset_reports
+_dataset_reports\Amazon_Computers.log,1588,1.55 KB,included utility/report directory _dataset_reports
+_dataset_reports\Amazon_Photo.json,1567,1.53 KB,included utility/report directory _dataset_reports
+_dataset_reports\Amazon_Photo.log,1569,1.53 KB,included utility/report directory _dataset_reports
+_dataset_reports\CiteSeer.json,2532,2.47 KB,included utility/report directory _dataset_reports
+_dataset_reports\CiteSeer.log,2534,2.47 KB,included utility/report directory _dataset_reports
+_dataset_reports\Cora.json,2526,2.47 KB,included utility/report directory _dataset_reports
+_dataset_reports\Cora.log,2528,2.47 KB,included utility/report directory _dataset_reports
+_dataset_reports\dataset_structure_report.json,19572,19.11 KB,included utility/report directory _dataset_reports
+_dataset_reports\ogbn_arxiv.json,1898,1.85 KB,included utility/report directory _dataset_reports
+_dataset_reports\ogbn_arxiv.log,2266,2.21 KB,included utility/report directory _dataset_reports
+_dataset_reports\PubMed.json,2562,2.50 KB,included utility/report directory _dataset_reports
+_dataset_reports\PubMed.log,2564,2.50 KB,included utility/report directory _dataset_reports
+_dataset_reports\Reddit2.json,2603,2.54 KB,included utility/report directory _dataset_reports
+_dataset_reports\Reddit2.log,2605,2.54 KB,included utility/report directory _dataset_reports
+_dataset_reports\Yelp_Graph.json,2633,2.57 KB,included utility/report directory _dataset_reports
+_dataset_reports\Yelp_Graph.log,2635,2.57 KB,included utility/report directory _dataset_reports
+_download_scripts\download_Amazon_Computers.py,702,702.00 B,included utility/report directory _download_scripts
+_download_scripts\download_Amazon_Photo.py,690,690.00 B,included utility/report directory _download_scripts
+_download_scripts\download_reddit2.py,1381,1.35 KB,included utility/report directory _download_scripts
+_download_scripts\download_reddit2_log.txt,1206,1.18 KB,included utility/report directory _download_scripts
+_download_scripts\download_yelp_graph.py,1634,1.60 KB,included utility/report directory _download_scripts
+_download_scripts\download_yelp_graph_log.txt,1315,1.28 KB,included utility/report directory _download_scripts
+_download_scripts\log_Amazon_Computers.txt,504,504.00 B,included utility/report directory _download_scripts
+_download_scripts\log_Amazon_Photo.txt,488,488.00 B,included utility/report directory _download_scripts
+_inspect_scripts\inspect_Amazon_Computers.py,6642,6.49 KB,included utility/report directory _inspect_scripts
+_inspect_scripts\inspect_Amazon_Photo.py,6626,6.47 KB,included utility/report directory _inspect_scripts
+_inspect_scripts\inspect_CiteSeer.py,6651,6.50 KB,included utility/report directory _inspect_scripts
+_inspect_scripts\inspect_Cora.py,6635,6.48 KB,included utility/report directory _inspect_scripts
+_inspect_scripts\inspect_ogbn_arxiv.py,6605,6.45 KB,included utility/report directory _inspect_scripts
+_inspect_scripts\inspect_PubMed.py,6643,6.49 KB,included utility/report directory _inspect_scripts
+_inspect_scripts\inspect_Reddit2.py,6607,6.45 KB,included utility/report directory _inspect_scripts
+_inspect_scripts\inspect_Yelp_Graph.py,6621,6.47 KB,included utility/report directory _inspect_scripts
+coreset_results\Amazon-Computers\dataset_info.json,685,685.00 B,included comparison result
+coreset_results\Amazon-Computers\partial_results.csv,9329,9.11 KB,included comparison result
+coreset_results\Amazon-Computers\results.csv,9329,9.11 KB,included comparison result
+coreset_results\Amazon-Photo\dataset_info.json,672,672.00 B,included comparison result
+coreset_results\Amazon-Photo\partial_results.csv,9232,9.02 KB,included comparison result
+coreset_results\Amazon-Photo\results.csv,9232,9.02 KB,included comparison result
+coreset_results\CiteSeer\dataset_info.json,673,673.00 B,included comparison result
+coreset_results\CiteSeer\partial_results.csv,7604,7.43 KB,included comparison result
+coreset_results\CiteSeer\results.csv,7604,7.43 KB,included comparison result
+coreset_results\Cora\dataset_info.json,660,660.00 B,included comparison result
+coreset_results\Cora\partial_results.csv,7466,7.29 KB,included comparison result
+coreset_results\Cora\results.csv,7466,7.29 KB,included comparison result
+coreset_results\ogbn-arxiv\dataset_info.json,620,620.00 B,included comparison result
+coreset_results\ogbn-arxiv\partial_results.csv,5416,5.29 KB,included comparison result
+coreset_results\PubMed\dataset_info.json,666,666.00 B,included comparison result
+coreset_results\PubMed\partial_results.csv,7341,7.17 KB,included comparison result
+coreset_results\PubMed\results.csv,7341,7.17 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\dataset_info.json,896,896.00 B,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\leaderboard_auto_r0.05.json,2315,2.26 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\leaderboard_auto_r0.10.json,2249,2.20 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\leaderboard_auto_r0.20.json,2308,2.25 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\leaderboard_auto_r0.30.json,2309,2.25 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\leaderboard_auto_r0.50.json,2276,2.22 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\partial_results.csv,21497,20.99 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_42\results.csv,21497,20.99 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\dataset_info.json,897,897.00 B,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\leaderboard_auto_r0.05.json,2309,2.25 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\leaderboard_auto_r0.10.json,2216,2.16 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\leaderboard_auto_r0.20.json,2309,2.25 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\leaderboard_auto_r0.30.json,2308,2.25 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\leaderboard_auto_r0.50.json,2327,2.27 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\partial_results.csv,21517,21.01 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_43\results.csv,21517,21.01 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\dataset_info.json,883,883.00 B,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\leaderboard_auto_r0.05.json,2294,2.24 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\leaderboard_auto_r0.10.json,2298,2.24 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\leaderboard_auto_r0.20.json,2292,2.24 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\leaderboard_auto_r0.30.json,2312,2.26 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\leaderboard_auto_r0.50.json,2296,2.24 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\partial_results.csv,20957,20.47 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Computers\seed_44\results.csv,20957,20.47 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\dataset_info.json,888,888.00 B,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\leaderboard_auto_r0.05.json,2286,2.23 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\leaderboard_auto_r0.10.json,2288,2.23 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\leaderboard_auto_r0.20.json,2274,2.22 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\leaderboard_auto_r0.30.json,2294,2.24 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\leaderboard_auto_r0.50.json,2255,2.20 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\partial_results.csv,21236,20.74 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_42\results.csv,21236,20.74 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\dataset_info.json,890,890.00 B,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\leaderboard_auto_r0.05.json,2291,2.24 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\leaderboard_auto_r0.10.json,2256,2.20 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\leaderboard_auto_r0.20.json,2323,2.27 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\leaderboard_auto_r0.30.json,2226,2.17 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\leaderboard_auto_r0.50.json,2329,2.27 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\partial_results.csv,21289,20.79 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_43\results.csv,21289,20.79 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\dataset_info.json,890,890.00 B,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\leaderboard_auto_r0.05.json,2276,2.22 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\leaderboard_auto_r0.10.json,2326,2.27 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\leaderboard_auto_r0.20.json,2311,2.26 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\leaderboard_auto_r0.30.json,2313,2.26 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\leaderboard_auto_r0.50.json,2296,2.24 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\partial_results.csv,21508,21.00 KB,included comparison result
+coreset_results_auto_teacher\Amazon-Photo\seed_44\results.csv,21508,21.00 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\dataset_info.json,886,886.00 B,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\leaderboard_auto_r0.05.json,2257,2.20 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\leaderboard_auto_r0.10.json,2246,2.19 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\leaderboard_auto_r0.20.json,2315,2.26 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\leaderboard_auto_r0.30.json,2295,2.24 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\leaderboard_auto_r0.50.json,2326,2.27 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\partial_results.csv,21055,20.56 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_42\results.csv,21055,20.56 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\leaderboard_auto_r0.05.json,2226,2.17 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\leaderboard_auto_r0.10.json,2243,2.19 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\leaderboard_auto_r0.20.json,2224,2.17 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\leaderboard_auto_r0.30.json,2226,2.17 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\leaderboard_auto_r0.50.json,2247,2.19 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\partial_results.csv,20807,20.32 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_43\results.csv,20807,20.32 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\dataset_info.json,886,886.00 B,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\leaderboard_auto_r0.05.json,2336,2.28 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\leaderboard_auto_r0.10.json,2314,2.26 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\leaderboard_auto_r0.20.json,2279,2.23 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\leaderboard_auto_r0.30.json,2331,2.28 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\leaderboard_auto_r0.50.json,2312,2.26 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\partial_results.csv,21205,20.71 KB,included comparison result
+coreset_results_auto_teacher\CiteSeer\seed_44\results.csv,21205,20.71 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\dataset_info.json,878,878.00 B,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\leaderboard_auto_r0.05.json,2262,2.21 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\leaderboard_auto_r0.10.json,2243,2.19 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\leaderboard_auto_r0.20.json,2262,2.21 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\leaderboard_auto_r0.30.json,2315,2.26 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\leaderboard_auto_r0.50.json,2329,2.27 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\partial_results.csv,20812,20.32 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_42\results.csv,20812,20.32 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\dataset_info.json,880,880.00 B,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\leaderboard_auto_r0.05.json,2273,2.22 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\leaderboard_auto_r0.10.json,2225,2.17 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\leaderboard_auto_r0.20.json,2228,2.18 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\leaderboard_auto_r0.30.json,2245,2.19 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\leaderboard_auto_r0.50.json,2249,2.20 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\partial_results.csv,20524,20.04 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_43\results.csv,20524,20.04 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\dataset_info.json,880,880.00 B,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\leaderboard_auto_r0.05.json,2271,2.22 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\leaderboard_auto_r0.10.json,2243,2.19 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\leaderboard_auto_r0.20.json,2280,2.23 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\leaderboard_auto_r0.30.json,2240,2.19 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\leaderboard_auto_r0.50.json,2276,2.22 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\partial_results.csv,20545,20.06 KB,included comparison result
+coreset_results_auto_teacher\Cora\seed_44\results.csv,20545,20.06 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\leaderboard_auto_r0.05.json,2292,2.24 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\leaderboard_auto_r0.10.json,2324,2.27 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\leaderboard_auto_r0.20.json,2310,2.26 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\leaderboard_auto_r0.30.json,2324,2.27 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\leaderboard_auto_r0.50.json,2325,2.27 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\partial_results.csv,21184,20.69 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_42\results.csv,21184,20.69 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\dataset_info.json,888,888.00 B,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\leaderboard_auto_r0.05.json,2292,2.24 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\leaderboard_auto_r0.10.json,2288,2.23 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\leaderboard_auto_r0.20.json,2291,2.24 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\leaderboard_auto_r0.30.json,2310,2.26 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\leaderboard_auto_r0.50.json,2308,2.25 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\partial_results.csv,20963,20.47 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_43\results.csv,20963,20.47 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\dataset_info.json,891,891.00 B,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\leaderboard_auto_r0.05.json,2290,2.24 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\leaderboard_auto_r0.10.json,2326,2.27 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\leaderboard_auto_r0.20.json,2289,2.24 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\leaderboard_auto_r0.30.json,2308,2.25 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\leaderboard_auto_r0.50.json,2322,2.27 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\partial_results.csv,21284,20.79 KB,included comparison result
+coreset_results_auto_teacher\PubMed\seed_44\results.csv,21284,20.79 KB,included comparison result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\dataset_info.json,897,897.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\leaderboard_auto_ls_r0.05.json,3686,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\leaderboard_auto_ls_r0.10.json,3605,3.52 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\leaderboard_auto_ls_r0.20.json,3700,3.61 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\leaderboard_auto_ls_r0.30.json,3696,3.61 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\leaderboard_auto_ls_r0.50.json,3706,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\partial_results.csv,22493,21.97 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_42\results.csv,22493,21.97 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\dataset_info.json,897,897.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\leaderboard_auto_ls_r0.05.json,3671,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\leaderboard_auto_ls_r0.10.json,3631,3.55 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\leaderboard_auto_ls_r0.20.json,3657,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\leaderboard_auto_ls_r0.30.json,3689,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\leaderboard_auto_ls_r0.50.json,3643,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\partial_results.csv,22513,21.99 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_43\results.csv,22513,21.99 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\dataset_info.json,884,884.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\leaderboard_auto_ls_r0.05.json,3638,3.55 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\leaderboard_auto_ls_r0.10.json,3712,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\leaderboard_auto_ls_r0.20.json,3666,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\leaderboard_auto_ls_r0.30.json,3637,3.55 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\leaderboard_auto_ls_r0.50.json,3638,3.55 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\partial_results.csv,21906,21.39 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Computers\seed_44\results.csv,21906,21.39 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\dataset_info.json,890,890.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\leaderboard_auto_ls_r0.05.json,3665,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\leaderboard_auto_ls_r0.10.json,3645,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\leaderboard_auto_ls_r0.20.json,3660,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\leaderboard_auto_ls_r0.30.json,3680,3.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\leaderboard_auto_ls_r0.50.json,3642,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\partial_results.csv,22541,22.01 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_42\results.csv,22541,22.01 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\dataset_info.json,889,889.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\leaderboard_auto_ls_r0.05.json,3643,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\leaderboard_auto_ls_r0.10.json,3665,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\leaderboard_auto_ls_r0.20.json,3656,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\leaderboard_auto_ls_r0.30.json,3651,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\leaderboard_auto_ls_r0.50.json,3715,3.63 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\partial_results.csv,22369,21.84 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_43\results.csv,22369,21.84 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\dataset_info.json,890,890.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\leaderboard_auto_ls_r0.05.json,3680,3.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\leaderboard_auto_ls_r0.10.json,3658,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\leaderboard_auto_ls_r0.20.json,3658,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\leaderboard_auto_ls_r0.30.json,3683,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\leaderboard_auto_ls_r0.50.json,3676,3.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\partial_results.csv,22369,21.84 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Amazon-Photo\seed_44\results.csv,22369,21.84 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\dataset_info.json,886,886.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\leaderboard_auto_ls_r0.05.json,3653,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\leaderboard_auto_ls_r0.10.json,3722,3.63 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\leaderboard_auto_ls_r0.20.json,3707,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\leaderboard_auto_ls_r0.30.json,3683,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\leaderboard_auto_ls_r0.50.json,3652,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\partial_results.csv,22174,21.65 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_42\results.csv,22174,21.65 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\dataset_info.json,889,889.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\leaderboard_auto_ls_r0.05.json,3628,3.54 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\leaderboard_auto_ls_r0.10.json,3635,3.55 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\leaderboard_auto_ls_r0.20.json,3651,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\leaderboard_auto_ls_r0.30.json,3665,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\leaderboard_auto_ls_r0.50.json,3647,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\partial_results.csv,22187,21.67 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_43\results.csv,22187,21.67 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\dataset_info.json,886,886.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\leaderboard_auto_ls_r0.05.json,3618,3.53 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\leaderboard_auto_ls_r0.10.json,3655,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\leaderboard_auto_ls_r0.20.json,3656,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\leaderboard_auto_ls_r0.30.json,3689,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\leaderboard_auto_ls_r0.50.json,3648,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\partial_results.csv,22107,21.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\CiteSeer\seed_44\results.csv,22107,21.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\dataset_info.json,877,877.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\leaderboard_auto_ls_r0.05.json,3603,3.52 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\leaderboard_auto_ls_r0.10.json,3669,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\leaderboard_auto_ls_r0.20.json,3669,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\leaderboard_auto_ls_r0.30.json,3708,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\leaderboard_auto_ls_r0.50.json,3722,3.63 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\partial_results.csv,22028,21.51 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_42\results.csv,22028,21.51 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\dataset_info.json,880,880.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\leaderboard_auto_ls_r0.05.json,3646,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\leaderboard_auto_ls_r0.10.json,3642,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\leaderboard_auto_ls_r0.20.json,3655,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\leaderboard_auto_ls_r0.30.json,3685,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\leaderboard_auto_ls_r0.50.json,3669,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\partial_results.csv,21932,21.42 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_43\results.csv,21932,21.42 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\dataset_info.json,880,880.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\leaderboard_auto_ls_r0.05.json,3641,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\leaderboard_auto_ls_r0.10.json,3635,3.55 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\leaderboard_auto_ls_r0.20.json,3709,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\leaderboard_auto_ls_r0.30.json,3650,3.56 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\leaderboard_auto_ls_r0.50.json,3655,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\partial_results.csv,21943,21.43 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\Cora\seed_44\results.csv,21943,21.43 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\dataset_info.json,890,890.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\leaderboard_auto_ls_r0.05.json,3651,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\leaderboard_auto_ls_r0.10.json,3681,3.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\leaderboard_auto_ls_r0.20.json,3709,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\leaderboard_auto_ls_r0.30.json,3682,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\leaderboard_auto_ls_r0.50.json,3689,3.60 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\partial_results.csv,22136,21.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_42\results.csv,22136,21.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\dataset_info.json,890,890.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\leaderboard_auto_ls_r0.05.json,3676,3.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\leaderboard_auto_ls_r0.10.json,3692,3.61 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\leaderboard_auto_ls_r0.20.json,3706,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\leaderboard_auto_ls_r0.30.json,3710,3.62 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\leaderboard_auto_ls_r0.50.json,3671,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\partial_results.csv,22173,21.65 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_43\results.csv,22173,21.65 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\dataset_info.json,890,890.00 B,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\leaderboard_auto_ls_r0.05.json,3671,3.58 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\leaderboard_auto_ls_r0.10.json,3678,3.59 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\leaderboard_auto_ls_r0.20.json,3637,3.55 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\leaderboard_auto_ls_r0.30.json,3656,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\leaderboard_auto_ls_r0.50.json,3657,3.57 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\partial_results.csv,22183,21.66 KB,included main AutoTeacher-LS result
+coreset_results_auto_teacher_ls\PubMed\seed_44\results.csv,22183,21.66 KB,included main AutoTeacher-LS result
+coreset_results_fast_no_facility\plots\Amazon-Computers_class_balance_l1.pdf,17731,17.32 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Computers_coverage_mean_cos_dist.pdf,18770,18.33 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Computers_selected_diversity_proxy.pdf,18126,17.70 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Computers_selection_time_sec.pdf,17661,17.25 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Computers_test_acc.pdf,18657,18.22 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Computers_test_f1_macro.pdf,18703,18.26 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Photo_class_balance_l1.pdf,18112,17.69 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Photo_coverage_mean_cos_dist.pdf,19040,18.59 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Photo_selected_diversity_proxy.pdf,18391,17.96 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Photo_selection_time_sec.pdf,18891,18.45 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Photo_test_acc.pdf,19308,18.86 KB,included comparison result
+coreset_results_fast_no_facility\plots\Amazon-Photo_test_f1_macro.pdf,19410,18.96 KB,included comparison result
+coreset_results_fast_no_facility\plots\CiteSeer_class_balance_l1.pdf,17714,17.30 KB,included comparison result
+coreset_results_fast_no_facility\plots\CiteSeer_coverage_mean_cos_dist.pdf,17724,17.31 KB,included comparison result
+coreset_results_fast_no_facility\plots\CiteSeer_selected_diversity_proxy.pdf,18608,18.17 KB,included comparison result
+coreset_results_fast_no_facility\plots\CiteSeer_selection_time_sec.pdf,17575,17.16 KB,included comparison result
+coreset_results_fast_no_facility\plots\CiteSeer_test_acc.pdf,18532,18.10 KB,included comparison result
+coreset_results_fast_no_facility\plots\CiteSeer_test_f1_macro.pdf,18050,17.63 KB,included comparison result
+coreset_results_fast_no_facility\plots\Cora_class_balance_l1.pdf,17243,16.84 KB,included comparison result
+coreset_results_fast_no_facility\plots\Cora_coverage_mean_cos_dist.pdf,17274,16.87 KB,included comparison result
+coreset_results_fast_no_facility\plots\Cora_selected_diversity_proxy.pdf,18115,17.69 KB,included comparison result
+coreset_results_fast_no_facility\plots\Cora_selection_time_sec.pdf,17551,17.14 KB,included comparison result
+coreset_results_fast_no_facility\plots\Cora_test_acc.pdf,18062,17.64 KB,included comparison result
+coreset_results_fast_no_facility\plots\Cora_test_f1_macro.pdf,18093,17.67 KB,included comparison result
+coreset_results_fast_no_facility\plots\PubMed_class_balance_l1.pdf,17645,17.23 KB,included comparison result
+coreset_results_fast_no_facility\plots\PubMed_coverage_mean_cos_dist.pdf,18114,17.69 KB,included comparison result
+coreset_results_fast_no_facility\plots\PubMed_selected_diversity_proxy.pdf,18387,17.96 KB,included comparison result
+coreset_results_fast_no_facility\plots\PubMed_selection_time_sec.pdf,17938,17.52 KB,included comparison result
+coreset_results_fast_no_facility\plots\PubMed_test_acc.pdf,18646,18.21 KB,included comparison result
+coreset_results_fast_no_facility\plots\PubMed_test_f1_macro.pdf,18717,18.28 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_42\dataset_info.json,897,897.00 B,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_42\partial_results.csv,20691,20.21 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_42\results.csv,20691,20.21 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_43\dataset_info.json,897,897.00 B,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_43\partial_results.csv,20716,20.23 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_43\results.csv,20716,20.23 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_44\dataset_info.json,884,884.00 B,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_44\partial_results.csv,20131,19.66 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Computers\seed_44\results.csv,20131,19.66 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_42\dataset_info.json,890,890.00 B,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_42\partial_results.csv,20582,20.10 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_42\results.csv,20582,20.10 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_43\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_43\partial_results.csv,20583,20.10 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_43\results.csv,20583,20.10 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_44\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_44\partial_results.csv,20727,20.24 KB,included comparison result
+coreset_results_fast_no_facility\Amazon-Photo\seed_44\results.csv,20727,20.24 KB,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_42\dataset_info.json,886,886.00 B,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_42\partial_results.csv,20332,19.86 KB,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_42\results.csv,20332,19.86 KB,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_43\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_43\partial_results.csv,20456,19.98 KB,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_43\results.csv,20456,19.98 KB,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_44\dataset_info.json,886,886.00 B,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_44\partial_results.csv,20189,19.72 KB,included comparison result
+coreset_results_fast_no_facility\CiteSeer\seed_44\results.csv,20189,19.72 KB,included comparison result
+coreset_results_fast_no_facility\Cora\seed_42\dataset_info.json,878,878.00 B,included comparison result
+coreset_results_fast_no_facility\Cora\seed_42\partial_results.csv,19783,19.32 KB,included comparison result
+coreset_results_fast_no_facility\Cora\seed_42\results.csv,19783,19.32 KB,included comparison result
+coreset_results_fast_no_facility\Cora\seed_43\dataset_info.json,881,881.00 B,included comparison result
+coreset_results_fast_no_facility\Cora\seed_43\partial_results.csv,20295,19.82 KB,included comparison result
+coreset_results_fast_no_facility\Cora\seed_43\results.csv,20295,19.82 KB,included comparison result
+coreset_results_fast_no_facility\Cora\seed_44\dataset_info.json,880,880.00 B,included comparison result
+coreset_results_fast_no_facility\Cora\seed_44\partial_results.csv,20132,19.66 KB,included comparison result
+coreset_results_fast_no_facility\Cora\seed_44\results.csv,20132,19.66 KB,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_42\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_42\partial_results.csv,20286,19.81 KB,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_42\results.csv,20286,19.81 KB,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_43\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_43\partial_results.csv,20168,19.70 KB,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_43\results.csv,20168,19.70 KB,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_44\dataset_info.json,890,890.00 B,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_44\partial_results.csv,20445,19.97 KB,included comparison result
+coreset_results_fast_no_facility\PubMed\seed_44\results.csv,20445,19.97 KB,included comparison result
+coreset_results_teacher_proto\plots\CiteSeer_class_balance_l1.pdf,17756,17.34 KB,included comparison result
+coreset_results_teacher_proto\plots\CiteSeer_coverage_mean_cos_dist.pdf,17912,17.49 KB,included comparison result
+coreset_results_teacher_proto\plots\CiteSeer_selected_diversity_proxy.pdf,18631,18.19 KB,included comparison result
+coreset_results_teacher_proto\plots\CiteSeer_test_acc.pdf,18018,17.60 KB,included comparison result
+coreset_results_teacher_proto\plots\CiteSeer_test_f1_macro.pdf,18248,17.82 KB,included comparison result
+coreset_results_teacher_proto\plots\Cora_class_balance_l1.pdf,17339,16.93 KB,included comparison result
+coreset_results_teacher_proto\plots\Cora_coverage_mean_cos_dist.pdf,17415,17.01 KB,included comparison result
+coreset_results_teacher_proto\plots\Cora_selected_diversity_proxy.pdf,18144,17.72 KB,included comparison result
+coreset_results_teacher_proto\plots\Cora_test_acc.pdf,18201,17.77 KB,included comparison result
+coreset_results_teacher_proto\plots\Cora_test_f1_macro.pdf,18247,17.82 KB,included comparison result
+coreset_results_teacher_proto\CiteSeer\seed_42\dataset_info.json,886,886.00 B,included comparison result
+coreset_results_teacher_proto\CiteSeer\seed_42\partial_results.csv,20349,19.87 KB,included comparison result
+coreset_results_teacher_proto\CiteSeer\seed_42\results.csv,20349,19.87 KB,included comparison result
+coreset_results_teacher_proto\Cora\seed_42\dataset_info.json,879,879.00 B,included comparison result
+coreset_results_teacher_proto\Cora\seed_42\partial_results.csv,20179,19.71 KB,included comparison result
+coreset_results_teacher_proto\Cora\seed_42\results.csv,20179,19.71 KB,included comparison result
+coreset_results_teacher_proto\PubMed\seed_42\dataset_info.json,889,889.00 B,included comparison result
+coreset_results_teacher_proto\PubMed\seed_42\partial_results.csv,7944,7.76 KB,included comparison result

@@ -1,0 +1,116 @@
+{
+  "name": "Reddit2",
+  "loader": "Reddit2",
+  "root": "data/Reddit2",
+  "status": "ok",
+  "error": null,
+  "torch_version": "2.12.0+cpu",
+  "root_exists": true,
+  "root_size_bytes": 2126637398,
+  "root_size_human": "1.98 GB",
+  "root_file_count": 7,
+  "raw_exists": true,
+  "processed_exists": true,
+  "dataset_repr": "Reddit2()",
+  "dataset_len": 1,
+  "data": {
+    "x": {
+      "shape": [
+        232965,
+        602
+      ],
+      "dtype": "torch.float32",
+      "numel": 140244930,
+      "element_size": 4,
+      "memory_bytes": 560979720,
+      "memory_human": "534.99 MB",
+      "min": -0.2685970366001129,
+      "max": 22373.0
+    },
+    "edge_index": {
+      "shape": [
+        2,
+        23213838
+      ],
+      "dtype": "torch.int64",
+      "numel": 46427676,
+      "element_size": 8,
+      "memory_bytes": 371421408,
+      "memory_human": "354.22 MB",
+      "min": 0.0,
+      "max": 232964.0
+    },
+    "edge_attr": null,
+    "y": {
+      "shape": [
+        232965
+      ],
+      "dtype": "torch.int64",
+      "numel": 232965,
+      "element_size": 8,
+      "memory_bytes": 1863720,
+      "memory_human": "1.78 MB",
+      "min": 0.0,
+      "max": 40.0
+    },
+    "pos": null,
+    "num_nodes": 232965,
+    "num_edges": 23213838,
+    "num_node_features": 602,
+    "is_undirected": true,
+    "has_isolated_nodes": true,
+    "has_self_loops": false,
+    "masks": {
+      "train_mask": {
+        "shape": [
+          232965
+        ],
+        "dtype": "torch.bool",
+        "numel": 232965,
+        "element_size": 1,
+        "memory_bytes": 232965,
+        "memory_human": "227.50 KB",
+        "min": 0.0,
+        "max": 1.0,
+        "true_count": 153932
+      },
+      "val_mask": {
+        "shape": [
+          232965
+        ],
+        "dtype": "torch.bool",
+        "numel": 232965,
+        "element_size": 1,
+        "memory_bytes": 232965,
+        "memory_human": "227.50 KB",
+        "min": 0.0,
+        "max": 1.0,
+        "true_count": 23699
+      },
+      "test_mask": {
+        "shape": [
+          232965
+        ],
+        "dtype": "torch.bool",
+        "numel": 232965,
+        "element_size": 1,
+        "memory_bytes": 232965,
+        "memory_human": "227.50 KB",
+        "min": 0.0,
+        "max": 1.0,
+        "true_count": 55334
+      }
+    },
+    "num_labels_total": 232965,
+    "num_classes_approx": 41,
+    "unique_labels_count": 41,
+    "keys": [
+      "y",
+      "x",
+      "train_mask",
+      "val_mask",
+      "edge_index",
+      "test_mask"
+    ]
+  }
+}

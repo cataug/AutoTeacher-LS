@@ -1,0 +1,11 @@
+Downloading https://github.com/shchur/gnn-benchmark/raw/master/data/npz/amazon_electronics_computers.npz
+Processing...
+Done!
+================================================================================
+Downloading / processing: Amazon-Computers
+================================================================================
+Amazon-Computers OK
+Data(x=[13752, 767], edge_index=[2, 491722], y=[13752])
+x: torch.Size([13752, 767])
+edge_index: torch.Size([2, 491722])
+y: torch.Size([13752])

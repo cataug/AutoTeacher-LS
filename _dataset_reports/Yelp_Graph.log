@@ -1,0 +1,117 @@
+{
+  "name": "Yelp-Graph",
+  "loader": "Yelp",
+  "root": "data/YelpGraph",
+  "status": "ok",
+  "error": null,
+  "torch_version": "2.12.0+cpu",
+  "root_exists": true,
+  "root_size_bytes": 3507548848,
+  "root_size_human": "3.27 GB",
+  "root_file_count": 7,
+  "raw_exists": true,
+  "processed_exists": true,
+  "dataset_repr": "Yelp()",
+  "dataset_len": 1,
+  "data": {
+    "x": {
+      "shape": [
+        716847,
+        300
+      ],
+      "dtype": "torch.float32",
+      "numel": 215054100,
+      "element_size": 4,
+      "memory_bytes": 860216400,
+      "memory_human": "820.37 MB",
+      "min": -4.861669540405273,
+      "max": 4.857534885406494
+    },
+    "edge_index": {
+      "shape": [
+        2,
+        13954819
+      ],
+      "dtype": "torch.int64",
+      "numel": 27909638,
+      "element_size": 8,
+      "memory_bytes": 223277104,
+      "memory_human": "212.93 MB",
+      "min": 0.0,
+      "max": 716846.0
+    },
+    "edge_attr": null,
+    "y": {
+      "shape": [
+        716847,
+        100
+      ],
+      "dtype": "torch.float32",
+      "numel": 71684700,
+      "element_size": 4,
+      "memory_bytes": 286738800,
+      "memory_human": "273.46 MB",
+      "min": 0.0,
+      "max": 1.0
+    },
+    "pos": null,
+    "num_nodes": 716847,
+    "num_edges": 13954819,
+    "num_node_features": 300,
+    "is_undirected": true,
+    "has_isolated_nodes": false,
+    "has_self_loops": true,
+    "masks": {
+      "train_mask": {
+        "shape": [
+          716847
+        ],
+        "dtype": "torch.bool",
+        "numel": 716847,
+        "element_size": 1,
+        "memory_bytes": 716847,
+        "memory_human": "700.05 KB",
+        "min": 0.0,
+        "max": 1.0,
+        "true_count": 537635
+      },
+      "val_mask": {
+        "shape": [
+          716847
+        ],
+        "dtype": "torch.bool",
+        "numel": 716847,
+        "element_size": 1,
+        "memory_bytes": 716847,
+        "memory_human": "700.05 KB",
+        "min": 0.0,
+        "max": 1.0,
+        "true_count": 107527
+      },
+      "test_mask": {
+        "shape": [
+          716847
+        ],
+        "dtype": "torch.bool",
+        "numel": 716847,
+        "element_size": 1,
+        "memory_bytes": 716847,
+        "memory_human": "700.05 KB",
+        "min": 0.0,
+        "max": 1.0,
+        "true_count": 71685
+      }
+    },
+    "num_labels_total": 71684700,
+    "num_classes_approx": 2,
+    "unique_labels_count": 2,
+    "keys": [
+      "test_mask",
+      "val_mask",
+      "train_mask",
+      "edge_index",
+      "y",
+      "x"
+    ]
+  }
+}
